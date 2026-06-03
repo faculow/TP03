@@ -1,8 +1,28 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
 }
+<script src =js/script.js></script>
+<h1>EL AHORCADO</h1>
+<p>Tienes que adivinar la siguiente palabra, si no lo logras en menos de 10 intentos, pierdes</p>
+<section>
+    <div>
+        @(string palabra = palabra.ObtenerPalabra)
+        @for(int i = 0; i <= palabra.length; i++){<h3>_</h3>}
+    </div>
+    <div>
+        Intentos = @intentos
+    </div>
+    <div>
+        @ganador
+    </div>
+    <div>
+        Ingrese una letra<input type = "text" id = "letraId" name = "letra" maxlength = "1"/>
+    </div>
+    <div>
+        Ingrese la palabra<input type = "hidden" id = "intentpId" name = "intentoPalabra" value = "1"/>
+    </div>
+    <div>
+        Enviar<input type="button" onclick="enviar()"/>
+    </div>
+</section>
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>

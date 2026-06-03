@@ -15,6 +15,9 @@ public class HomeController : Controller
 
     public IActionResult Index()
     {
+        PalabrasAhorcado palabra = new PalabrasAhorcado();
+        palabra = palabra.ObtenerPalabra();
+        ViewBag.palabra = palabra;
         return View();
     }
 
