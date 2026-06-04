@@ -5,6 +5,7 @@ public class PalabrasAhorcado{
     private int x;
 
     public PalabrasAhorcado(){
+        palabras = new List<string>();
         palabras.Add("MURCIELAGO");
         palabras.Add("MARADONA");
         palabras.Add("COLAPINTO");
@@ -20,7 +21,7 @@ public class PalabrasAhorcado{
 
     public string ObtenerPalabra(){
         Random aleatorio = new Random();
-        x = aleatorio.Next(0,11);
+        x = aleatorio.Next(0,9);
         return palabras[x];
     }
 }

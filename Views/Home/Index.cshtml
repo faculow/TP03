@@ -4,22 +4,24 @@
 <script src =js/script.js></script>
 <h1>EL AHORCADO</h1>
 <p>Tienes que adivinar la siguiente palabra, si no lo logras en menos de 10 intentos, pierdes</p>
-<section>
+<section class = "ahorcado">
     <div>
-        @(string palabra = palabra.ObtenerPalabra)
-        @for(int i = 0; i <= palabra.length; i++){<h3>_</h3>}
+        @for(int i = 0; i <= ViewBag.palabra.Length; i++){<p>_</p>}
     </div>
     <div>
-        Intentos = @intentos
+        Intentos = 
     </div>
     <div>
-        @ganador
+        Ganador = 
     </div>
     <div>
         Ingrese una letra<input type = "text" id = "letraId" name = "letra" maxlength = "1"/>
     </div>
     <div>
-        Ingrese la palabra<input type = "hidden" id = "intentpId" name = "intentoPalabra" value = "1"/>
+        Ingrese una palabra<input type = "text" id = "intentoId" name = "intento" value = "1"/>
+    </div>
+    <div>
+        La palabra es:<input type = "hidden" id = "palabraId" name = "palabra" value = "1"/>
     </div>
     <div>
         Enviar<input type="button" onclick="enviar()"/>
