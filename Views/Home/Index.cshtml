@@ -4,27 +4,24 @@
 <script src =js/script.js></script>
 <h1>EL AHORCADO</h1>
 <p>Tienes que adivinar la siguiente palabra, si no lo logras en menos de 10 intentos, pierdes</p>
-<section class = "ahorcado">
-    <div>
-        @for(int i = 0; i <= ViewBag.palabra.Length; i++){<p>_</p>}
+<section class="ahorcado">
+    <div id="guiones">
+        @for(int i = 0; i < ViewBag.palabra.Length; i++){<p>_</p>}
     </div>
-    <div>
-        Intentos = 
+    <div id="intentos">
+        Intentos = 0
     </div>
-    <div>
+    <div id="ganador">
         Ganador = 
     </div>
     <div>
-        Ingrese una letra<input type = "text" id = "letraId" name = "letra" maxlength = "1"/>
+        Ingrese una letra<input type="text" id="letraId" name="letra" maxlength="1" onkeypress="soloLetras(event)"/>
     </div>
     <div>
-        Ingrese una palabra<input type = "text" id = "intentoId" name = "intento" value = "1"/>
+        La palabra es:<input type="hidden" id="palabraId" name="palabra" value="@ViewBag.palabra"/>
     </div>
     <div>
-        La palabra es:<input type = "hidden" id = "palabraId" name = "palabra" value = "1"/>
-    </div>
-    <div>
-        Enviar<input type="button" onclick="enviar()"/>
+        <button onclick="enviar()">Enviar</button>
+        <button id="btnReiniciar" onclick="reiniciar()" disabled>Volver a jugar</button>
     </div>
 </section>
-

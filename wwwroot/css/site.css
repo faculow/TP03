@@ -34,3 +34,93 @@ body {
   display: inline-block;
   margin-right: 1%;
 }
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: #555;
+}
+
+.ahorcado {
+    background-color: #90c97f;
+    border: 3px solid #222;
+    border-radius: 12px;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#guiones {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+#guiones p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222;
+    border-bottom: 3px dashed #222;
+    width: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+#intentos, #ganador, #mensaje {
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+    text-align: center;
+}
+
+#mensaje {
+    color: #8b0000;
+    font-size: 14px;
+}
+
+input[type="text"] {
+  border: 2px solid #222;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 16px;
+  width: 180px;
+  background-color: #fff;
+}
+
+button {
+  background-color: #222;
+  color: #90c97f;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 4px;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #222;
+  font-weight: bold;
+}
