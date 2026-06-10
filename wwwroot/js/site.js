@@ -15,16 +15,10 @@ function enviar() {
 
     if (letra.length === 0) return;
 
-    let esLetra = false;
-    const codigo = letra.charCodeAt(0);
-    if (codigo >= 65 && codigo <= 90) {
-        esLetra = true;
-    }
-
-    if (!esLetra) {
-        inputLetra.value = "";
-        return;
-    }
+    if (letra < "A" || letra > "Z") {
+    inputLetra.value = "";
+    return;
+}
 
     let letraRepetida = false;
     for (let i = 0; i < letrasAdivinadas.length; i++) {

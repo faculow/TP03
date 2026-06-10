@@ -2,26 +2,29 @@
     ViewData["Title"] = "Home Page";
 }
 <script src =js/script.js></script>
+<header>
 <h1>EL AHORCADO</h1>
 <p>Tienes que adivinar la siguiente palabra, si no lo logras en menos de 10 intentos, pierdes</p>
+</header>
+
 <section class="ahorcado">
-    <div id="guiones">
-        @for(int i = 0; i < ViewBag.palabra.Length; i++){<p>_</p>}
-    </div>
-    <div id="intentos">
-        Intentos = 0
-    </div>
-    <div id="ganador">
-        Ganador = 
-    </div>
-    <div>
-        Ingrese una letra<input type="text" id="letraId" name="letra" maxlength="1" onkeypress="soloLetras(event)"/>
-    </div>
-    <div>
-        La palabra es:<input type="hidden" id="palabraId" name="palabra" value="@ViewBag.palabra"/>
-    </div>
-    <div>
-        <button onclick="enviar()">Enviar</button>
-        <button id="btnReiniciar" onclick="reiniciar()" disabled>Volver a jugar</button>
-    </div>
+<div id="guiones">
+    @for(int i = 0; i < ViewBag.palabra.Length; i++){<p>_</p>}
+</div>
+<div id="intentos">
+    Intentos = 0
+</div>
+<div id="ganador">
+    Ganador = 
+</div>
+<div>
+    Ingrese una letra <input type="text" id="letraId" name="letra" maxlength="1" onkeypress="soloLetras(event)"/>
+</div>
+<div>
+    La palabra es: <input type="hidden" id="palabraId" name="palabra" value="@ViewBag.palabra"/>
+</div>
+<div>
+    <button onclick="enviar()">Enviar</button>
+    <button id="btnReiniciar" onclick="reiniciar()" disabled>Volver a jugar</button>
+</div>
 </section>
