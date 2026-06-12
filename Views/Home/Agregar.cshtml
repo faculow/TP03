@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Agregar Palabra";
+}
+
+<h1>AGREGAR NUEVA PALABRA</h1>
+
+<form action="/Home/GuardarPalabra" method="POST">
+    <div>
+        <input type="text" name="palabraForm" minlength="8" required placeholder="Mínimo 8 letras..." />
+    </div>
+    <br />
+    <div>
+        <button type="submit">Guardar Palabra</button>
+    </div>
+</form>
+
+<br />
+<a href="/Home/Index">Volver al juego</a>
+</section>

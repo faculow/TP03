@@ -30,4 +30,20 @@ public class HomeController : Controller
     {
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
+
+    public IActionResult Agregar()
+    {
+        return View();
+    }
+
+    [HttpPost]
+    public IActionResult GuardarPalabra(string palabraForm)
+    {
+        if (!string.IsNullOrEmpty(palabraForm) && palabraForm.Length >= 8)
+        {
+            BD.InsertarPalabra(palabraForm.ToUpper());
+        }
+
+        return RedirectToAction("Index");
+    }
 }
